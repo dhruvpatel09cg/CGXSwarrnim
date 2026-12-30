@@ -168,6 +168,8 @@ const z = 30;   // Must be assigned a value immediately
 
 ```
 
+---
+
 #### 5. Hoisting (Hoisting Behavior & Initialization)
 
 * **`var`** is hoisted and immediately initialized to `undefined`, allowing it to be accessed before declaration without an error.
